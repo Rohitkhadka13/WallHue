@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Backend runtime data
+backend/media/
+backend/data/
+backend/samples/*
+!backend/samples/.gitkeep
+# Downloaded dev-only segmentation model (~15 MB)
+backend/assets/models/
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

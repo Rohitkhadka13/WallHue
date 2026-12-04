@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "textures": [
+    {
+      "id": "lime-plaster",
+      "name": "Lime plaster",
+      "category": "plaster",
+      "file": "lime-plaster.jpg",
+      "thumb": "lime-plaster_thumb.jpg",
+      "avg_color": "#D5CCBD",
+      "default_scale": 1.0
+    },
+    {
+      "id": "washed-linen",
+      "name": "Washed linen",
+      "category": "fabric",
+      "file": "washed-linen.jpg",
+      "thumb": "washed-linen_thumb.jpg",
+      "avg_color": "#D8D0C2",
+      "default_scale": 1.0
+    },
+    {
+      "id": "soft-concrete",
+      "name": "Soft concrete",
+      "category": "concrete",
+      "file": "soft-concrete.jpg",
+      "thumb": "soft-concrete_thumb.jpg",
+      "avg_color": "#BCB8B0",
+      "default_scale": 1.2
+    },
+    {
+      "id": "grasscloth",
+      "name": "Grasscloth",
+      "category": "natural",
+      "file": "grasscloth.jpg",
+      "thumb": "grasscloth_thumb.jpg",
+      "avg_color": "#CBBC9E",
+      "default_scale": 0.9
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same warm paper as the Flutter theme. The launch window and the first
+         Flutter frame now share one color, so slow startup never flashes black. -->
+    <color name="launch_background">#F6F1E8</color>
+</resources>

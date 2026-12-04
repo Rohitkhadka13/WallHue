@@ -1,0 +1,30 @@
+name: ai_home_decor
+description: "Wallhue — repaint the walls in photos of your own room."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  cached_network_image: ^3.4.1
+  dio: ^5.11.1
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_colorpicker: ^1.1.0
+  flutter_secure_storage: ^11.2.0
+  gal: ^2.3.3
+  image_picker: ^1.2.3
+  jwt_decoder: ^2.0.1
+  path_provider: ^2.1.6
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

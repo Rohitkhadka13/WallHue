@@ -1,0 +1,3 @@
+The textures in this folder were generated procedurally for Wallhue
+and are released under CC0 1.0 (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
